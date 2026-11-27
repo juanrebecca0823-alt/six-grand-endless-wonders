@@ -15,8 +15,8 @@ import { journeys, modes, type Stop } from '../data/journeys'
 import { asset } from '../setup/asset'
 
 const props = withDefaults(defineProps<{ day: number, width?: number, height?: number }>(), {
-  width: 600,
-  height: 368,
+  width: 860,
+  height: 390,
 })
 
 const W = props.width
@@ -246,22 +246,6 @@ const landTransform = computed(() => `translate(${-cam.x * scale.value},${-cam.y
 
 <template>
   <div class="journey">
-    <!-- timeline -->
-    <ol class="tl">
-      <template v-for="(s, i) in stops" :key="i">
-        <li v-if="s.leg" class="tl-leg" :class="{ dim: step >= 1 && step <= stops.length && step - 1 < i }" :style="{ '--c': modes[s.leg.mode].color }">
-          <span :class="modes[s.leg.mode].icon" />{{ s.leg.note }}
-        </li>
-        <li class="tl-stop" :class="{ on: activeIndex === i, dim: step >= 1 && step <= stops.length && step - 1 < i }">
-          <img v-if="s.thumb" :src="asset(s.thumb)" alt="">
-          <div>
-            <div class="tl-time">{{ s.time }}</div>
-            <div class="tl-name">{{ s.name }}</div>
-          </div>
-        </li>
-      </template>
-    </ol>
-
     <!-- map -->
     <div class="map" :style="{ width: `${W}px`, height: `${H}px` }">
       <svg :width="W" :height="H" :viewBox="`0 0 ${W} ${H}`">
@@ -383,7 +367,7 @@ const landTransform = computed(() => `translate(${-cam.x * scale.value},${-cam.y
 </template>
 
 <style scoped>
-.journey { display: flex; gap: 16px; align-items: flex-start; margin-top: 8px; }
+.journey { display: flex; justify-content: center; align-items: center; margin-top: 6px; }
 
 /* ---- timeline ---- */
 .tl { list-style: none; margin: 0 !important; padding: 0 !important; width: 232px; flex-shrink: 0; }

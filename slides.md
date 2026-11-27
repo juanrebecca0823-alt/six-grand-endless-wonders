@@ -21,45 +21,37 @@ Cover: Jiufen Old Street at night — Sunkenbean (CC BY-SA 4.0), via Wikimedia C
 class: text-sm
 ---
 
-### Overview · Agenda
-
 ## Table of Contents
 
-<div class="grid grid-cols-2 gap-4 mt-6">
-  <Link to="3" class="!border-none block p-4 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
+<div class="grid grid-cols-2 gap-4 mt-8">
+  <Link to="3" class="!border-none block p-5 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
     <div class="text-xs font-bold tracking-wider uppercase text-amber-700">01 · Day 01</div>
-    <div class="text-base font-bold mt-1 text-slate-800">Taipei & Mountain Towns</div>
-    <div class="text-xs text-slate-600 mt-1">Songshan Airport, Yonghe Soy Milk, Longshan Temple, Shifen, Jiufen & TCM</div>
+    <div class="text-lg font-bold mt-1 text-slate-800">Taipei & Mountain Towns</div>
   </Link>
 
-  <Link to="5" class="!border-none block p-4 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
+  <Link to="5" class="!border-none block p-5 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
     <div class="text-xs font-bold tracking-wider uppercase text-amber-700">02 · Day 02</div>
-    <div class="text-base font-bold mt-1 text-slate-800">Heading South to Taichung</div>
-    <div class="text-xs text-slate-600 mt-1">Four Four South Village, Taipei 101, Miyahara Eye Hospital & Shenji New Village</div>
+    <div class="text-lg font-bold mt-1 text-slate-800">Heading South to Taichung</div>
   </Link>
 
-  <Link to="7" class="!border-none block p-4 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
+  <Link to="7" class="!border-none block p-5 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
     <div class="text-xs font-bold tracking-wider uppercase text-amber-700">03 · Day 03</div>
-    <div class="text-base font-bold mt-1 text-slate-800">Lukang Heritage & Return</div>
-    <div class="text-xs text-slate-600 mt-1">Lukang Old Street, Nine-Turns Lane, Tianhou Temple & Taipei Songshan Airport (TSA)</div>
+    <div class="text-lg font-bold mt-1 text-slate-800">Lukang Heritage & Return</div>
   </Link>
 
-  <Link to="9" class="!border-none block p-4 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
+  <Link to="9" class="!border-none block p-5 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
     <div class="text-xs font-bold tracking-wider uppercase text-amber-700">04 · Budget</div>
-    <div class="text-base font-bold mt-1 text-slate-800">Financial Summary</div>
-    <div class="text-xs text-slate-600 mt-1">3-Day Total Budget Overview (Under NT$ 6,000 / Person)</div>
+    <div class="text-lg font-bold mt-1 text-slate-800">Financial Summary</div>
   </Link>
 
-  <Link to="10" class="!border-none block p-4 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
+  <Link to="10" class="!border-none block p-5 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
     <div class="text-xs font-bold tracking-wider uppercase text-amber-700">05 · Culture</div>
-    <div class="text-base font-bold mt-1 text-slate-800">Cultural & Historical Insights</div>
-    <div class="text-xs text-slate-600 mt-1">Heritage Context Behind Our Six Destinations</div>
+    <div class="text-lg font-bold mt-1 text-slate-800">Cultural & Historical Insights</div>
   </Link>
 
-  <Link to="12" class="!border-none block p-4 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
+  <Link to="12" class="!border-none block p-5 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 transition">
     <div class="text-xs font-bold tracking-wider uppercase text-amber-700">06 · Credits</div>
-    <div class="text-base font-bold mt-1 text-slate-800">Photo Credits & Sources</div>
-    <div class="text-xs text-slate-600 mt-1">Wikimedia Commons & Attribution References</div>
+    <div class="text-lg font-bold mt-1 text-slate-800">Photo Credits & Sources</div>
   </Link>
 </div>
 
@@ -85,26 +77,20 @@ class: text-sm
 
 ## Historic Temples & Lantern Skies
 
-<div class="grid grid-cols-[1.35fr_220px] gap-8 mt-3">
-<div class="pr-2">
+<div class="mt-3">
 
-- **06:20 – 11:00｜Songshan Airport, Ximending & Longshan Temple**
-  - Bus from **Taipei Songshan Airport (TSA)** (NT$15) to **Yonghe Soy Milk** (Exit 1, MRT Ximen; NT$50–80).
-  - Walk 18 mins at 08:30 to **Bangka Longshan Temple** for incense rituals & moon-block divination until 11:00.
+- **Morning｜Songshan Airport, Ximending & Longshan Temple**
 - **Afternoon｜Pingxi Line & Jiufen Old Street**
-  - TRA train to **Shifen Old Street** for shared sky lanterns (~NT$200–250/group).
-  - Dusk at **Jiufen**: **Lai A-Po Taro Balls**, 3rd-gen **A-Lan Caozaiguo**, & **Yuwan Bozai** (~NT$300).
 - **Evening｜TCM Acupuncture & Stay**
-  - Acupuncture at **Changshengtang TCM Clinic** (NT$150–300) & stay at **CU Hotel Taipei** (NT$556).
 
-> **Day 1 Estimated Cost:** ~ <span v-mark.underline.orange>NT$ 1,396</span> / person
+> **Day 1 Estimated Cost:** ~ <span v-mark.highlight.yellow>NT$ 1,396</span> / person
 
 </div>
-<div class="flex flex-col gap-4">
-  <Pic src="/photos/longshan.jpg" label="Bangka Longshan Temple" class="h-26" />
-  <Pic src="/photos/shifen.jpg" label="Shifen Old Street · Sky Lanterns" class="h-26" />
-  <Pic src="/photos/acupuncture.jpg" label="TCM Acupuncture" class="h-26" />
-</div>
+
+<div class="grid grid-cols-3 gap-4 mt-5">
+  <Pic src="/photos/longshan.jpg" label="Bangka Longshan Temple" class="h-44" />
+  <Pic src="/photos/shifen.jpg" label="Shifen Old Street · Sky Lanterns" class="h-44" />
+  <Pic src="/photos/acupuncture.jpg" label="TCM Acupuncture" class="h-44" />
 </div>
 
 <Credit>
@@ -133,31 +119,28 @@ class: text-sm
 
 ## Urban Icons & Cultural Clusters
 
-<div class="grid grid-cols-[1.35fr_220px] gap-8 mt-3">
-<div class="pr-2">
+<div class="mt-2">
 
-- **09:00–11:30｜Xinyi District:** Visit **Four Four South Village** for panoramic **Taipei 101** photos.
-- **12:00–14:30｜Southbound Coach:** Intercity coach from Taipei Bus Station to Taichung (~2.5 hrs).
-- **14:30–16:30｜Miyahara Ophthalmology:** Drop bags at hostel; red-brick heritage & signature ice cream.
-- **16:30–21:00｜Shenji New Village & Greenway:** Artisan markets in renovated dorms & evening stroll at Taichung Eslite Park Lane.
+- **Morning｜Four Four South Village & Taipei 101**
+- **Afternoon｜Miyahara Ophthalmology**
+- **Evening｜Shenji New Village & Greenway & Taichung Eslite Park Lane**
 
-<div class="text-xs [&_td]:!py-1 [&_th]:!py-1">
+<div class="text-xs [&_td]:!py-0.5 [&_th]:!py-0.5 mt-2">
 
-**Day 2 Budget Breakdown (Subtotal: <span v-mark.underline.orange>NT$ 2,090</span>):**
+**Day 2 Budget Breakdown (Subtotal: <span v-mark.highlight.yellow>NT$ 2,090</span>):**
 
-| Item | Cost | Item | Cost |
-|---|---|---|---|
-| MRT & Taichung Bus | **NT$ 50** | Intercity Coach (Taipei → Taichung) | **NT$ 340** |
-| Miyahara Ice Cream (3 scoops) | **NT$ 300** | Meals & Snacks | **NT$ 500** |
-| Flexible Entertainment | **NT$ 300** | Taichung Hostel (1 Night) | **NT$ 600** |
+| Item | Cost | Item | Cost | Item | Cost |
+|---|---|---|---|---|---|
+| MRT & Taichung Bus | **NT$ 50** | Intercity Coach | **NT$ 340** | Miyahara Ice Cream | **NT$ 300** |
+| Meals & Snacks | **NT$ 500** | Flexible Entertainment | **NT$ 300** | Taichung Hostel | **NT$ 600** |
 
 </div>
 </div>
-<div class="flex flex-col gap-4">
-  <Pic src="/photos/fourfour.jpg" label="Four Four South Village × Taipei 101" class="h-26" />
-  <Pic src="/photos/miyahara.jpg" label="Miyahara Eye Hospital" class="h-26" />
-  <Pic src="/photos/shenji.jpg" label="Shenji New Village" class="h-26" />
-</div>
+
+<div class="grid grid-cols-3 gap-4 mt-4">
+  <Pic src="/photos/fourfour.jpg" label="Four Four South Village × Taipei 101" class="h-36" />
+  <Pic src="/photos/miyahara.jpg" label="Miyahara Eye Hospital" class="h-36" />
+  <Pic src="/photos/shenji.jpg" label="Shenji New Village" class="h-36" />
 </div>
 
 <Credit>
@@ -175,7 +158,7 @@ clicks: 5
 <JourneyMap :day="3" />
 
 <Credit>
-Songshan Airport: Suicasmo (CC BY-SA 4.0), via Wikimedia Commons
+Taichung Station: Noroi (CC BY-SA 4.0) · Songshan Airport: Suicasmo (CC BY-SA 4.0) — via Wikimedia Commons
 </Credit>
 
 ---
@@ -186,30 +169,22 @@ class: text-sm
 
 ## Century-Old Town & Airport Departure
 
-<div class="grid grid-cols-[1fr_220px] gap-5 mt-2">
-<div>
+<div class="mt-3">
 
-- **Morning｜Taiwan Tourist Shuttle to Lukang**
-  - Board shuttle from Taichung Station (~1 hr via EasyCard).
-  - Explore **Lukang Old Street**, **Nine-Turns Lane**, and **Lukang Tianhou Temple**.
+- **Morning｜Lukang Old Street, Nine-Turns Lane, and Lukang Tianhou Temple**
 - **Afternoon｜Traditional Lukang Delicacies**
-  - Taste local **flour rice noodles (Mianxianhu)**, **taro balls**, and **ox-tongue pastries**.
 - **Evening｜Budget Return to Taipei Songshan Airport**
-  - Take intercity coach directly from Taichung/Changhua to **Taipei Songshan Airport (TSA)** (skipping HSR to stay under NT$ 6,000).
 
-> **Return Route:** `Lukang` ➔ `Taichung` ➔ `Taipei Songshan Airport (TSA)`
+> **Day 3 Estimated Cost:** ~ <span v-mark.highlight.yellow>NT$ 1,300</span> / person
 
 </div>
-<div class="flex flex-col gap-2">
-  <Pic src="/photos/tianhou.jpg" label="Lukang Tianhou Temple" class="h-30" />
-  <Pic src="/photos/nineturns.jpg" label="Nine-Turns Lane" class="h-30" />
-</div>
-</div>
 
-<div class="grid grid-cols-3 gap-3 mt-2.5">
-  <Pic src="/photos/mianxianhu.jpg" label="Mianxianhu (Vermicelli)" class="h-24" />
-  <Pic src="/photos/taroballs.jpg" label="Taro Balls" class="h-24" />
-  <Pic src="/photos/oxtongue.jpg" label="Lukang Ox-Tongue Pastry" class="h-24" />
+<div class="grid grid-cols-5 gap-3 mt-5">
+  <Pic src="/photos/tianhou.jpg" label="Lukang Tianhou Temple" class="h-40" />
+  <Pic src="/photos/nineturns.jpg" label="Nine-Turns Lane" class="h-40" />
+  <Pic src="/photos/mianxianhu.jpg" label="Mianxianhu" class="h-40" />
+  <Pic src="/photos/taroballs.jpg" label="Taro Balls" class="h-40" />
+  <Pic src="/photos/oxtongue.jpg" label="Ox-Tongue Pastry" class="h-40" />
 </div>
 
 <Credit>
@@ -279,12 +254,19 @@ class: text-sm
 <div class="flex flex-col gap-5 mt-5">
   <div class="grid grid-cols-[150px_1fr_140px] gap-4 items-center">
     <Pic src="/photos/acupuncture.jpg" label="TCM Acupuncture" class="h-32 w-full" />
-    <p class="!my-0 leading-relaxed"><b>1. TCM Acupuncture & <i>Qi</i> Meridians:</b> Traditional Chinese Medicine balances the flow of <i>Qi</i> by stimulating specific acupoints along meridian channels to relieve fatigue and restore harmony.</p>
+    <p class="!my-0 leading-relaxed"><b>1. TCM Acupuncture:</b> Stimulating specific acupoints to relieve fatigue and restore harmony.</p>
     <Pic src="/photos/meridian.jpg" label="Meridian & Acupoints" class="h-32 w-full" />
   </div>
   <div class="flex gap-4 items-center">
     <Pic src="/photos/lukang-old-street.jpg" label="Lukang Old Street" class="h-32 w-44 shrink-0" />
-    <p class="!my-0 leading-relaxed"><b>2. Lukang Historic Port Town:</b> Once Taiwan's second-largest port ("First Fucheng, second Lugang, third Bangka"), preserving red-brick alleys and wind-shielding <i>Nine-Turns Lanes</i>.</p>
+    <div class="leading-relaxed">
+      <div class="font-bold">2. Lukang Historic Port Town</div>
+      <div class="mt-1 space-y-0.5">
+        <div>Tainan City</div>
+        <div>Lukang Township</div>
+        <div>Wanhua District</div>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -321,6 +303,7 @@ class: text-xs
 - **Taipei Bus Station:** Chen Hao Hsuan (CC BY 2.0), Wikimedia Commons
 - **Miyahara Eye Hospital:** YangChen(TW) (CC BY 2.0), Wikimedia Commons
 - **Shenji New Village & Park Lane:** Wpcpey (CC BY 4.0), Wikimedia Commons
+- **Taichung Station:** Noroi (CC BY-SA 4.0), Wikimedia Commons
 - **Lukang Tianhou Temple & Old Street:** Foxy Who (CC BY-SA 3.0), Wikimedia Commons
 - **Nine-Turns Lane:** David Stanley (CC BY 2.0), Wikimedia Commons
 - **Lukang Delicacies:** Jjj84206 (CC BY-SA 4.0) · Fumikas Sagisavas (CC0) · neverbutterfly (CC BY 2.0)
@@ -337,9 +320,7 @@ background: /photos/skyline.jpg
 class: text-center
 ---
 
-# Thank You for Listening!
-
-### Six Grand, Endless Wonders
+# <span class="text-4xl leading-snug">Smart budget, timeless stories—experience the real Taiwan with us!</span>
 
 **Presented by:** 何宣辰、阮紫瑄、曾筠淇、張詠皓、麥樂筠
 

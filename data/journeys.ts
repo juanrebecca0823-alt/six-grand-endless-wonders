@@ -41,9 +41,9 @@ export const journeys: Record<number, Stop[]> = {
     { name: 'Taichung Eslite Park Lane', time: 'Evening', lon: 120.6634, lat: 24.1515, thumb: '/photos/parklane.jpg', side: 'left', leg: { mode: 'walk', note: 'Walk · ~15 min' } },
   ],
   3: [
-    { name: 'Taichung Station', time: 'Morning', lon: 120.6853, lat: 24.1372, thumb: '/photos/miyahara.jpg', side: 'right' },
+    { name: 'Taichung Station', time: 'Morning', lon: 120.6853, lat: 24.1372, thumb: '/photos/taichung-station.jpg', side: 'right' },
     { name: 'Lukang Old Town', time: 'Late morning', lon: 120.4340, lat: 24.0560, thumb: '/photos/tianhou.jpg', side: 'bottom', leg: { mode: 'bus', note: 'Shuttle · ~1 hr' } },
-    { name: 'Taichung Station', time: 'Evening', lon: 120.6853, lat: 24.1372, thumb: '/photos/miyahara.jpg', side: 'right', leg: { mode: 'bus', note: 'Shuttle · ~45 min' } },
+    { name: 'Taichung Station', time: 'Evening', lon: 120.6853, lat: 24.1372, thumb: '/photos/taichung-station.jpg', side: 'right', leg: { mode: 'bus', note: 'Shuttle · ~45 min' } },
     { name: 'Taipei Songshan Airport (TSA)', time: 'Departure', lon: 121.5525, lat: 25.0697, thumb: '/photos/songshan-airport.jpg', side: 'left', leg: { mode: 'coach', note: 'Coach · ~2.5 hrs' } },
   ],
 }
