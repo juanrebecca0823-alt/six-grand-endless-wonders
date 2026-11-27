@@ -209,7 +209,7 @@ class: text-sm
 - **Day 3 · Lukang & Return — NT$ 1,300**
   - Lukang Tourist Shuttle ($180), Lukang Snacks ($350), Souvenirs ($250), Coach to Songshan Airport ($320), Buffer ($200)
 
-> **Grand Total: ~ <span v-mark.underline.orange>NT$ 4,786 – 5,265</span> / Person** (Smart Coach Strategy saves > NT$ 1,200 vs. High Speed Rail!)
+> **Grand Total: ~ <span v-mark.highlight.yellow>NT$ 4,786 – 5,265</span> / Person** (Smart Coach Strategy saves > NT$ 1,200 vs. High Speed Rail!)
 
 </div>
 <div class="flex flex-col gap-2">
